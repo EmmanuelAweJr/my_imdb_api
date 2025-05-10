@@ -2,21 +2,26 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+The challenge is to provide 
+n easy-to-use HTTP API that allows users to query and retrieve movie data by genre from a large CSV dataset.
 
 ## Description
-TODO - How have you solved the problem?
+This Flask-based application loads movie records from a CSV file and exposes endpoints that filter movies based on a given genre. 
+It parses the Genre field into individual genres, performs case-insensitive matching, and returns the results as JSON.
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+n/a
 
 ## Usage
-TODO - How does it work?
-```
-./my_project argument1 argument2
-```
+python app.py
+# By query string
+curl "http://localhost:8080/?genre=Comedy"
+
+# By URL path
+curl "http://localhost:8080/Comedy"
 
 ### The Core Team
+Emmanuel Awe
 
 
 <span><i>Made at <a href='https://qwasar.io'>Qwasar SV -- Software Engineering School</a></i></span>
